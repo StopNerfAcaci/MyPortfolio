@@ -3,6 +3,20 @@ import React from "react";
 
 const projectsData: PortfolioItem[] = [
   {
+    id: 0,
+    title: "Vacancy",
+    description: "A narrative driven combine with solving mistery.",
+    image: "/img/vacancy.png",
+    tags: ["All", "3D"],
+    links: [
+      {
+        href: "https://www.youtube.com/watch?v=VUiKaL7rjDA",
+        label: "Open project preview",
+        type: "preview",
+      },
+    ],
+  },
+  {
     id: 1,
     title: "Tank flow",
     description: "A puzzle game where player using the tank to clean the map.",
